@@ -10,6 +10,6 @@ RUN npm ci
 
 COPY --chown=app-user:app . .
 
-USER app-user
+# USER app-user
 EXPOSE 3000
 CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
